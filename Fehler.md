@@ -1,0 +1,2 @@
+# Fehler bei der Datenbankverbindung
+Tritt ein Fehler bei der Datenbankverbindung beim starten des Programms auf, so sind die Verbindungsdaten vermutlich nicht korrekt. Dies lässt sich unter Datei->Einstellungen->Datenbank ändern. Im nachhinein kann die Verbindung gestest und übernommen werden (Buttons)
