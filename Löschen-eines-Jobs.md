@@ -2,7 +2,7 @@ Um einen Job zu löschen müssen alle Beziehungen im Datenschema bekannt sein, d
 
 [[https://github.com/Fenox/LSC1ProgrammingTool/blob/Refactoringv0.2/DatenbankSchema.jpg|alt=Datenbankschema]]
 
-## Löschen von Einträgen:
+## Löschen von Einträgen
 Ein eintrag kann aus einer Tabelle gelöscht werden wenn der Primärschlüssel in keiner Tabelle vorkommt, zu der eine Beziehung besteht. Bestehen keine Beziehungen über den Primärschlüssel kann ein Eintrag auch nicht gelöscht werden (siehe tworkdata, TurnTable)
 
 ### Beispiel: Löschen aus tjobname
